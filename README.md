@@ -1,7 +1,6 @@
 # Praktikum 2 - The Knight's Tour
 
 ## Kelompok 6
-
 | NRP | Nama |
 |---|---|
 | 5053251002 | Selly Aisyah |
@@ -9,13 +8,11 @@
 | 5053251027 | Deara Briliana Putri |
 
 ## Deskripsi Program
-
 Program Knight's Tour merupakan program yang mencari jalur pergerakan bidak kuda pada papan catur berukuran 8 × 8. Bidak kuda harus mengunjungi seluruh 64 kotak papan tepat satu kali dengan mengikuti aturan pergerakan kuda dalam permainan catur.
 
 Program menyediakan dua jenis penyelesaian, yaitu Open Tour dan Closed Tour. Open Tour memungkinkan bidak kuda berhenti pada kotak terakhir setelah seluruh papan dikunjungi, sedangkan Closed Tour mengharuskan posisi terakhir dapat terhubung kembali ke posisi awal melalui satu langkah kuda.
 
 ## Algoritma yang Digunakan
-
 Program menggunakan kombinasi algoritma Warnsdorff's Rule dan Backtracking.
 
 - **Warnsdorff's Rule:** Memprioritaskan kotak tujuan yang memiliki jumlah pilihan langkah lanjutan paling sedikit. Strategi ini bertujuan untuk mengunjungi kotak yang lebih sulit dijangkau lebih awal.
@@ -24,7 +21,6 @@ Program menggunakan kombinasi algoritma Warnsdorff's Rule dan Backtracking.
 Kombinasi kedua algoritma tersebut digunakan untuk mencari jalur yang memenuhi aturan Knight's Tour.
 
 ## Fitur dan Implementasi
-
 - Papan catur berukuran 8 × 8.
 - Pemilihan mode Open Tour dan Closed Tour.
 - Input posisi awal bidak kuda menggunakan notasi koordinat catur.
@@ -35,7 +31,6 @@ Kombinasi kedua algoritma tersebut digunakan untuk mencari jalur yang memenuhi a
 - Penyimpanan visualisasi jalur pergerakan dalam format SVG.
 
 ## Alur Pemrograman
-
 1. Program meminta pengguna memilih mode Open Tour atau Closed Tour.
 2. Pengguna memasukkan koordinat awal bidak kuda.
 3. Program memvalidasi koordinat yang dimasukkan.
@@ -49,10 +44,14 @@ Kombinasi kedua algoritma tersebut digunakan untuk mencari jalur yang memenuhi a
 11. Jika seluruh 64 kotak berhasil dikunjungi, program memeriksa apakah solusi memenuhi ketentuan mode yang dipilih.
 12. Program menampilkan hasil jalur pada papan catur dan menyimpan visualisasi ke file `route.svg`.
 
-## Output Program
+## Contoh Input
+```text
+1 = Open tour, 2 = Closed tour: 1
+Start square (example: a 8): a 8
+```
 
+## Output Program
 Program menghasilkan dua bentuk output:
 
 1. **Output Terminal:** Menampilkan papan catur dengan angka yang menunjukkan urutan kunjungan bidak kuda pada setiap kotak.
 2. **Output SVG:** Menyimpan visualisasi jalur pergerakan bidak kuda ke file `route.svg`, termasuk garis jalur dan penanda posisi awal serta akhir.
-
